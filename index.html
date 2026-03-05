@@ -1,12 +1,42 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
     <title>Rock Paper Scissors</title>
-</head>
-<body>
-    
+  </head>
+  <body>
+    <div class="header">
+      <p class="title">Rock, Paper, Scissors!</p>
+    </div>
+    <div class="choices">
+      <div class="choice-top">
+        <div class="player">
+          <p id="playerText">Player Choice: </p>
+          <p id="playerScore">Score: 0</p>
+        </div>
+        <div class="cpu">
+          <p id="cpuText">CPU Choice: </p>
+          <p id="cpuScore">Score: 0</p>
+        </div>
+      </div>
+
+      <div class="choice-bottom">
+        <div class="player-choice">
+          <div class="buttons">
+            <button id="rock">Rock</button>
+            <button id="paper">Paper</button>
+            <button id="scissors">Scissors</button>
+          </div>
+        </div>
+        <div class="cpu-choice"></div>
+      </div>
+    </div>
+    <div class="outcome">
+      <p class="result"></p>
+      <button class="reset">RESET</button>
+    </div>
     <script src="rps.js"></script>
-</body>
+  </body>
 </html>
